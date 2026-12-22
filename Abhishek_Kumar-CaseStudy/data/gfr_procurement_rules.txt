@@ -1,0 +1,17 @@
+GOVERNMENT OF INDIA - MINISTRY OF FINANCE
+EXTRACT: GENERAL FINANCIAL RULES (GFR) - PROCUREMENT & IT ASSETS (TRAINING EDITION)
+
+Rule 154: Purchase of Goods without Quotation
+Purchase of goods up to the value of Rs. 50,000 (Rupees Fifty Thousand only) on each occasion may be made without inviting quotations or bids on the basis of a certificate to be recorded by the competent authority in the prescribed format.
+
+Rule 155: Purchase of Goods by Purchase Committee
+In case a certain item is not available on the GeM portal, purchase of goods costing above Rs. 50,000 and up to Rs. 5,00,000 (Rupees Five Lakhs only) on each occasion may be made on the recommendations of a duly constituted Local Purchase Committee consisting of three members of an appropriate level as decided by the Head of the Department.
+
+Rule 149: Government e-Marketplace (GeM) Mandatory Procurement
+Procurement of common use goods and services by Ministries or Departments is mandatory for Goods or Services available on GeM. For purchases up to Rs. 50,000, direct purchase through any available supplier on GeM meeting quality and delivery requirements is permitted. For purchases above Rs. 50,000 and up to Rs. 10,00,000, procurement must be done through the GeM seller having the lowest price among at least three different manufacturers.
+
+Rule 196: Disposal of Obsolete and Surplus IT Hardware
+Unserviceable or obsolete IT hardware (desktops, laptops, printers, and servers) must be certified by a Technical Condemnation Committee before disposal. Devices that have completed 5 years of active service and are declared beyond economical repair (BER) may be disposed of via authorized e-waste recyclers registered with the Central Pollution Control Board (CPCB). Hard drives and SSDs must be physically degaussed or shredded prior to handover to ensure zero data leakage.
+
+Rule 210: Emergency Procurement Power of District Magistrates
+In the event of a declared natural disaster or public health emergency, the District Magistrate or Head of District Office is empowered to authorize emergency procurement of essential relief supplies up to Rs. 15,00,000 without prior tender, provided post-facto financial concurrence is obtained from the State Finance Department within 30 working days.
